@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IANOVA · Languages · Knowledge · Opportunities</title>
+  <meta name="description" content="IANOVA: clases de idiomas, interpretación, traducción, asesoramiento en extranjería y desarrollo web y de software.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600&family=Noto+Serif+Georgian:wght@500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Iconos SVG reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v2.5L16 19h-4"/><path d="M6 9h7M6 12h4"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16"/><path d="M4 7l-3 7a3.5 3.5 0 0 0 6 0zM20 7l-3 7a3.5 3.5 0 0 0 6 0z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M9 9l-3 2.5L9 14M15 9l3 2.5-3 2.5M8 21h8"/></symbol>
+    <symbol id="i-hands" viewBox="0 0 24 24"><path d="M2 12l4-4 4 2 3-2 3 1 6 3"/><path d="M22 12l-4 4-3-1-2 2-2-1-2 1-3-2-4-1"/><path d="M10 10l3 3M12 9l3 3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="IANOVA, inicio">
+        <span class="brand__mark">IA</span>
+        <span class="brand__text">
+          <span class="brand__name">IANOVA</span>
+          <span class="brand__tag">Languages · Knowledge · Opportunities</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link is-active" data-i18n="nav_home">Inicio</a></li>
+          <li><a href="#nosotros" class="nav__link" data-i18n="nav_about">Quiénes somos</a></li>
+          <li><a href="#idiomas" class="nav__link" data-i18n="nav_languages">Idiomas</a></li>
+          <li><a href="#servicios" class="nav__link" data-i18n="nav_services">Servicios</a></li>
+          <li><a href="#colaboradores" class="nav__link" data-i18n="nav_partners">Colaboradores</a></li>
+          <li><a href="#contacto" class="nav__link" data-i18n="nav_contact">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn--navy nav__cta"><span data-i18n="cta_info">Solicita información</span> <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </nav>
+
+      <div class="header__tools">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button class="lang__btn" data-lang="es" aria-pressed="true">ES</button>
+          <button class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+          <button class="lang__btn" data-lang="ka" aria-pressed="false" title="ქართული">KA</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__sky" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span data-i18n="hero_title_a">Conectando idiomas, culturas y</span>
+            <em data-i18n="hero_title_b">oportunidades.</em>
+          </h1>
+          <p class="hero__subtitle" data-i18n="hero_subtitle">Tu puente entre idiomas, conocimiento y un mundo sin fronteras.</p>
+          <span class="hero__swoosh" aria-hidden="true"></span>
+          <a href="#servicios" class="btn btn--gold"><span data-i18n="hero_cta">Descubre todo lo que podemos ofrecerte</span> <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <!-- Imagen del globo: cámbiala por la que quieras (img/globo.png, .jpg, .webp...) -->
+          <img class="globe" src="img/globo.svg" alt="" width="480" height="480">
+
+          <div class="welcome">
+            <p class="welcome__script">Welcome</p>
+            <ul class="welcome__list">
+              <li lang="es">Bienvenido</li>
+              <li lang="en">Welcome</li>
+              <li lang="ka">მოგესალმებით</li>
+              <li lang="pt">Bem-vindo</li>
+              <li lang="fr">Bienvenue</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="quick">
+          <li><a href="#idiomas" class="quick__item"><span class="quick__ico"><svg class="ico"><use href="#i-book"/></svg></span><span data-i18n="q_lang">Clases de idiomas</span></a></li>
+          <li><a href="#servicios" class="quick__item"><span class="quick__ico"><svg class="ico"><use href="#i-chat"/></svg></span><span data-i18n="q_interp">Interpretación</span></a></li>
+          <li><a href="#servicios" class="quick__item"><span class="quick__ico"><svg class="ico"><use href="#i-doc"/></svg></span><span data-i18n="q_transl">Traducción</span></a></li>
+          <li><a href="#servicios" class="quick__item"><span class="quick__ico"><svg class="ico"><use href="#i-scale"/></svg></span><span data-i18n="q_immig">Asesoramiento en extranjería</span></a></li>
+          <li><a href="#servicios" class="quick__item"><span class="quick__ico"><svg class="ico"><use href="#i-code"/></svg></span><span data-i18n="q_tech">Desarrollo web y software</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section section--cream" id="servicios">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="services_eyebrow">Nuestros servicios</p>
+          <h2 class="section__title" data-i18n="services_title">Todo lo que necesitas, en un solo lugar</h2>
+          <p class="section__intro" data-i18n="services_intro">Combinamos idiomas, trámites y tecnología para acompañarte en cada paso, estés donde estés.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__media card__media--idiomas"><svg class="ico"><use href="#i-book"/></svg></div>
+            <div class="card__body">
+              <h3 data-i18n="c1_title">Idiomas</h3>
+              <p data-i18n="c1_text">Aprende, comunica, crece.</p>
+              <a href="#idiomas" class="card__go" aria-label="Idiomas"><svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media card__media--interpretacion"><svg class="ico"><use href="#i-chat"/></svg></div>
+            <div class="card__body">
+              <h3 data-i18n="c2_title">Interpretación</h3>
+              <p data-i18n="c2_text">Conecta en cualquier contexto.</p>
+              <a href="#contacto" class="card__go" aria-label="Interpretación"><svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media card__media--traduccion"><svg class="ico"><use href="#i-doc"/></svg></div>
+            <div class="card__body">
+              <h3 data-i18n="c3_title">Traducción</h3>
+              <p data-i18n="c3_text">Precisión y confianza. Traducción jurada con traductores jurados colaboradores.</p>
+              <a href="#contacto" class="card__go" aria-label="Traducción"><svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media card__media--extranjeria"><svg class="ico"><use href="#i-scale"/></svg></div>
+            <div class="card__body">
+              <h3 data-i18n="c4_title">Extranjería</h3>
+              <p data-i18n="c4_text">Tu guía en cada paso: NIE, arraigo, renovaciones y citas.</p>
+              <a href="#contacto" class="card__go" aria-label="Extranjería"><svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media card__media--tech"><svg class="ico"><use href="#i-code"/></svg></div>
+            <div class="card__body">
+              <h3 data-i18n="c5_title">Desarrollo web y software</h3>
+              <p data-i18n="c5_text">Webs, aplicaciones y soluciones con IA para tu negocio.</p>
+              <a href="#contacto" class="card__go" aria-label="Desarrollo web y software"><svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media card__media--colab"><svg class="ico"><use href="#i-hands"/></svg></div>
+            <div class="card__body">
+              <h3 data-i18n="c6_title">Servicios profesionales</h3>
+              <p data-i18n="c6_text">Una red de expertos a tu servicio.</p>
+              <a href="#colaboradores" class="card__go" aria-label="Servicios profesionales"><svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUIÉNES SOMOS ============ -->
+    <section class="section" id="nosotros">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="about_eyebrow">Quiénes somos</p>
+          <h2 class="section__title" data-i18n="about_title">Un equipo pequeño, cercano y multilingüe</h2>
+          <p data-i18n="about_p1">Somos un grupo de profesionales especializados en enseñanza de idiomas, trámites de extranjería y tecnología.</p>
+          <p data-i18n="about_p2">Sabemos lo que es empezar en otro país, por eso te acompañamos con trato personal y en tu idioma.</p>
+        </div>
+        <ul class="values reveal">
+          <li><span class="values__ico"><svg class="ico"><use href="#i-chat"/></svg></span><div><h3 data-i18n="v1_title">Cercanía</h3><p data-i18n="v1_text">Atención personal, en tu idioma.</p></div></li>
+          <li><span class="values__ico"><svg class="ico"><use href="#i-check"/></svg></span><div><h3 data-i18n="v2_title">Rigor</h3><p data-i18n="v2_text">Cada trámite y cada texto, revisado con cuidado.</p></div></li>
+          <li><span class="values__ico"><svg class="ico"><use href="#i-code"/></svg></span><div><h3 data-i18n="v3_title">Tecnología</h3><p data-i18n="v3_text">Clases online y herramientas digitales que te ahorran tiempo.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ IDIOMAS ============ -->
+    <section class="section section--navy" id="idiomas">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow eyebrow--light" data-i18n="langs_eyebrow">Idiomas</p>
+          <h2 class="section__title" data-i18n="langs_title">Clases de inglés online, a tu ritmo</h2>
+          <p class="section__intro" data-i18n="langs_intro">Clases individuales o en grupo reducido, adaptadas a tu nivel y a tus objetivos.</p>
+        </header>
+        <div class="courses">
+          <article class="course reveal"><h3 data-i18n="k1_title">Inglés general</h3><p data-i18n="k1_text">Del nivel inicial al avanzado, con una base sólida de gramática y conversación.</p></article>
+          <article class="course reveal"><h3 data-i18n="k2_title">Inglés profesional</h3><p data-i18n="k2_text">Para el trabajo: reuniones, correos, entrevistas y presentaciones.</p></article>
+          <article class="course reveal"><h3 data-i18n="k3_title">Exámenes oficiales</h3><p data-i18n="k3_text">Preparación para certificaciones como Cambridge o IELTS.</p></article>
+          <article class="course reveal"><h3 data-i18n="k4_title">Conversación</h3><p data-i18n="k4_text">Gana fluidez y confianza hablando sobre temas reales.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLABORADORES ============ -->
+    <section class="section section--cream" id="colaboradores">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="partners_eyebrow">Colaboradores</p>
+          <h2 class="section__title" data-i18n="partners_title">Una red de expertos a tu servicio</h2>
+          <p class="section__intro" data-i18n="partners_intro">Trabajamos con profesionales acreditados para cubrir lo que tu caso necesite.</p>
+        </header>
+        <div class="partners">
+          <div class="partner reveal"><svg class="ico"><use href="#i-scale"/></svg><span data-i18n="p1">Abogados colegiados</span></div>
+          <div class="partner reveal"><svg class="ico"><use href="#i-doc"/></svg><span data-i18n="p2">Traductores jurados</span></div>
+          <div class="partner reveal"><svg class="ico"><use href="#i-chat"/></svg><span data-i18n="p3">Intérpretes</span></div>
+          <div class="partner reveal"><svg class="ico"><use href="#i-code"/></svg><span data-i18n="p4">Desarrolladores</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto">
+      <div class="container split split--contact">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="contact_eyebrow">Contacto</p>
+          <h2 class="section__title" data-i18n="contact_title">Cuéntanos qué necesitas</h2>
+          <p data-i18n="contact_text">Escríbenos y te respondemos lo antes posible, sin compromiso.</p>
+        </div>
+
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="f_name">Nombre</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required data-i18n-placeholder="f_name_ph" placeholder="Tu nombre">
+            <small class="field__error" data-i18n="err_name">Escribe tu nombre.</small>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="f_email">Correo electrónico</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="nombre@ejemplo.com">
+            <small class="field__error" data-i18n="err_email">Escribe un correo válido.</small>
+          </div>
+          <div class="field">
+            <label for="f-service" data-i18n="f_service">Servicio</label>
+            <select id="f-service" name="service">
+              <option value="idiomas" data-i18n="c1_title">Idiomas</option>
+              <option value="interpretacion" data-i18n="c2_title">Interpretación</option>
+              <option value="traduccion" data-i18n="c3_title">Traducción</option>
+              <option value="extranjeria" data-i18n="c4_title">Extranjería</option>
+              <option value="desarrollo" data-i18n="c5_title">Desarrollo web y software</option>
+              <option value="otro" data-i18n="f_other">Otro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-i18n="f_msg">Mensaje</label>
+            <textarea id="f-msg" name="message" rows="5" required data-i18n-placeholder="f_msg_ph" placeholder="¿En qué podemos ayudarte?"></textarea>
+            <small class="field__error" data-i18n="err_msg">Escribe tu mensaje.</small>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="f-privacy" required>
+            <span data-i18n="f_privacy">Acepto la política de privacidad.</span>
+          </label>
+          <small class="field__error field__error--check" data-i18n="err_privacy">Debes aceptar la política de privacidad.</small>
+          <button type="submit" class="btn btn--navy btn--block"><span data-i18n="f_send">Enviar</span> <svg class="ico"><use href="#i-arrow"/></svg></button>
+          <p class="form__ok" role="status" aria-live="polite" data-i18n="f_ok" hidden>¡Gracias! Hemos recibido tu mensaje (prototipo: aún no se envía).</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="brand brand--light">
+          <span class="brand__mark">IA</span>
+          <span class="brand__text"><span class="brand__name">IANOVA</span><span class="brand__tag">Languages · Knowledge · Opportunities</span></span>
+        </a>
+        <p class="footer__tagline" data-i18n="hero_subtitle">Tu puente entre idiomas, conocimiento y un mundo sin fronteras.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_nav">Navegación</h4>
+        <ul>
+          <li><a href="#inicio" data-i18n="nav_home">Inicio</a></li>
+          <li><a href="#nosotros" data-i18n="nav_about">Quiénes somos</a></li>
+          <li><a href="#servicios" data-i18n="nav_services">Servicios</a></li>
+          <li><a href="#contacto" data-i18n="nav_contact">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_social">Redes sociales</h4>
+        <ul>
+          <li><a href="#" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> IANOVA · <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

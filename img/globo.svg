@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <style>
+    .globe__meridians { transform-origin: 200px 200px; animation: spin 40s linear infinite; }
+    .globe__arcs path { stroke-dasharray: 320; stroke-dashoffset: 320; animation: draw 3.2s cubic-bezier(.2,.7,.2,1) forwards; }
+    .globe__arcs path:nth-child(2) { animation-delay: .4s; }
+    .globe__arcs path:nth-child(3) { animation-delay: .8s; }
+    .globe__arcs path:nth-child(4) { animation-delay: 1.2s; }
+    .globe__cities circle { animation: twinkle 2.6s ease-in-out infinite; }
+    .globe__cities circle:nth-child(odd) { animation-delay: 1.3s; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes twinkle { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .globe__arcs path { stroke-dashoffset: 0; } }
+  </style>
+            <defs>
+              <radialGradient id="g-sea" cx="38%" cy="32%" r="75%">
+                <stop offset="0" stop-color="#2d5b94"/>
+                <stop offset=".55" stop-color="#0f2747"/>
+                <stop offset="1" stop-color="#050f20"/>
+              </radialGradient>
+              <radialGradient id="g-glow" cx="50%" cy="50%" r="50%">
+                <stop offset=".7" stop-color="#7fb2ff" stop-opacity=".35"/>
+                <stop offset="1" stop-color="#7fb2ff" stop-opacity="0"/>
+              </radialGradient>
+              <clipPath id="g-clip"><circle cx="200" cy="200" r="165"/></clipPath>
+            </defs>
+            <circle cx="200" cy="200" r="198" fill="url(#g-glow)"/>
+            <circle cx="200" cy="200" r="165" fill="url(#g-sea)"/>
+            <g clip-path="url(#g-clip)" fill="none" stroke="#9cc3ff" stroke-opacity=".18">
+              <ellipse cx="200" cy="200" rx="165" ry="40"/>
+              <ellipse cx="200" cy="200" rx="165" ry="95"/>
+              <ellipse cx="200" cy="200" rx="165" ry="140"/>
+              <g class="globe__meridians">
+                <ellipse cx="200" cy="200" rx="40" ry="165"/>
+                <ellipse cx="200" cy="200" rx="95" ry="165"/>
+                <ellipse cx="200" cy="200" rx="140" ry="165"/>
+              </g>
+            </g>
+            <g class="globe__arcs" fill="none" stroke="#f0c674" stroke-width="1.6" stroke-linecap="round">
+              <path d="M110 170 Q170 90 245 150"/>
+              <path d="M245 150 Q300 180 290 255"/>
+              <path d="M150 260 Q200 200 245 150"/>
+              <path d="M110 170 Q120 240 150 260"/>
+            </g>
+            <g class="globe__cities" fill="#ffe3a1">
+              <circle cx="110" cy="170" r="4"/>
+              <circle cx="245" cy="150" r="5"/>
+              <circle cx="290" cy="255" r="4"/>
+              <circle cx="150" cy="260" r="4"/>
+              <circle cx="205" cy="115" r="2.5"/>
+              <circle cx="180" cy="210" r="2.5"/>
+              <circle cx="265" cy="205" r="2.5"/>
+              <circle cx="130" cy="215" r="2"/>
+            </g>
+          </svg>
